@@ -1,1 +1,1 @@
-Welcome to the kgc2015 wiki!
+Welcome to the my game dev story in kgc2015 wiki!
